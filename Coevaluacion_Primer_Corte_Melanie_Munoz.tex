@@ -1,0 +1,181 @@
+%============================================================
+% PLANTILLA -- INFORME DE COEVALUACION DE EXPOSICIONES (GA-EXP-02 - FORM)
+% Aplicaciones Distribuidas (ISR-701) -- UTEQ -- SPA 2026-2027
+% Compilacion: pdflatex -> pdflatex
+% Instrucciones: copie el bloque "INFORME DE UN EQUIPO" una vez por cada
+% equipo observado (todos menos el suyo) y reemplace los textos entre [ ].
+%============================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla,es-noquoting]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,top=2.5cm,bottom=2.5cm,left=2.5cm,right=2.2cm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{amsmath}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{uteqBlue}{HTML}{0E3F7E}
+\definecolor{uteqGray}{HTML}{F3F4F6}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.3}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcommand{\hdr}[1]{\textcolor{white}{\textbf{#1}}}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries\color{uteqBlue} Informe de coevaluación de exposiciones}\\[4pt]
+{\large Aplicaciones Distribuidas (ISR-701) --- GA-EXP-02 - FORM}\\[4pt]
+Evaluadora: Muñoz Vera Melanie Michelle \quad $\cdot$ \quad Equipo: Spotify (computación en la nube)\\
+\href{https://github.com/jcedenoi4/GA-SUM-01-EXP}{Repositorio del equipo Spotify}
+\quad $\cdot$ \quad
+\href{https://github.com/jcedenoi4/GA-SUM-01-EXP/blob/main/presentacion.pdf}{Presentación del equipo Spotify}
+\end{center}
+
+{\small Los apuntes recogen la participación registrada y detalles de las láminas. Los niveles y las notas de ejemplo se generaron al azar para mostrar el cálculo de la rúbrica.}
+
+\section{Equipo BMR --- Servicios web (SOAP y REST)}
+\textbf{Orden de exposición:} 1.er \par
+\textbf{Fecha:} 23/11/2026 \quad \textbf{Inicio:} 13:10 \quad \textbf{Fin:} 13:40\par \textbf{Duración:} 30 min \quad \textbf{Tiempo asignado:} ninguno.
+
+\textbf{Participación registrada.} Benites Pérez Dariem Alberto, Mendoza Bermello Angello Agustín y Rivas Piloso Dayver Yahir expusieron. Las notas indican que ninguno realizó práctica durante la sesión.
+
+\begin{tabularx}{\linewidth}{|C{0.65cm}|L{3.5cm}|C{1.1cm}|Y|}
+\hline
+\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta} \\
+\hline
+D1 & Cumplimiento de la guía (10) & 1 & Tema: SOAP y REST. Ejemplos en los PFC. \\
+\hline
+D2 & Fundamentación conceptual (20) & 2 & Tabla: contrato, formato, errores y caché. \\
+\hline
+D3 & Desarrollo técnico y demostración (15) & 3 & Los tres expusieron. Sin práctica en clase. \\
+\hline
+D4 & Análisis crítico y recomendación (20) & 0 & Lámina: SOAP para el SRI, REST para web y móvil. \\
+\hline
+D5 & Comunicación oral y visual (25) & 4 & Participaron los tres integrantes. \\
+\hline
+D6 & Fuentes y créditos (10) & 4 & En láminas: WSDL, OpenAPI y referencias HTTP. \\
+\hline
+\end{tabularx}
+
+\textbf{Nota de ejemplo (niveles aleatorios).} \(\dfrac{10\cdot1+20\cdot2+15\cdot3+20\cdot0+25\cdot4+10\cdot4}{40} = 5{,}875\) sobre 10.
+
+\textbf{Fortaleza.} La comparación usa criterios concretos, como contrato y caché, y los relaciona con casos de uso.
+
+\textbf{Mejora sugerida.} Ejecutar en vivo la medición que ya está en el repositorio y mostrar solicitudes comparables para explicar los resultados.
+
+\clearpage
+
+\section{Equipo LPQZ --- RPC, gRPC y RMI}
+\textbf{Orden de exposición:} 2.º \par
+\textbf{Fecha:} 23/11/2026 \quad \textbf{Inicio:} 13:45 \quad \textbf{Fin:} 14:25\par \textbf{Duración:} 40 min \quad \textbf{Tiempo asignado:} ninguno.
+
+\textbf{Participación registrada.} Steven Fernando Pozo Castillo y Luis David Quintero Rico expusieron e hicieron práctica. Las notas no registran una práctica de Jordan Josué Loor Suárez ni de Leonel Leonidas Zambrano Triviño. Su participación oral queda por confirmar.
+
+\begin{tabularx}{\linewidth}{|C{0.65cm}|L{3.5cm}|C{1.1cm}|Y|}
+\hline
+\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta} \\
+\hline
+D1 & Cumplimiento de la guía (10) & 2 & Tema: RPC, gRPC y RMI. \\
+\hline
+D2 & Fundamentación conceptual (20) & 4 & Láminas 2–3 de Pozo: RPC unaria, plazos y errores. \\
+\hline
+D3 & Desarrollo técnico y demostración (15) & 4 & Prácticas de Pozo y Quintero. \\
+\hline
+D4 & Análisis crítico y recomendación (20) & 3 & Lámina 2: gRPC requiere mecanismos adicionales para replicación y recuperación. \\
+\hline
+D5 & Comunicación oral y visual (25) & 3 & Pozo y Quintero expusieron. Pozo usó un esquema de la llamada. \\
+\hline
+D6 & Fuentes y créditos (10) & 1 & En láminas de Pozo: Netflix y documentación de gRPC. \\
+\hline
+\end{tabularx}
+
+\textbf{Nota de ejemplo (niveles aleatorios).} \(\dfrac{10\cdot2+20\cdot4+15\cdot4+20\cdot3+25\cdot3+10\cdot1}{40} = 7{,}625\) sobre 10.
+
+\textbf{Fortaleza.} La secuencia del cliente al servidor explica cómo se invoca, serializa y responde una RPC unaria.
+
+\textbf{Mejora sugerida.} Mostrar durante la práctica un plazo agotado y la respuesta que recibe el cliente para conectar la explicación con un fallo observable.
+
+\clearpage
+
+\section{Equipo BCM --- TCP, UDP y WebSockets}
+\textbf{Orden de exposición:} 3.er \par
+\textbf{Fecha:} 23/11/2026 \quad \textbf{Inicio:} 14:35 \quad \textbf{Fin:} 15:30\par \textbf{Duración:} 55 min \quad \textbf{Tiempo asignado:} ninguno.
+
+\textbf{Participación registrada.} Mario Sebastián Castro Coello y César Abrahan Macías Vásquez expusieron sin práctica. Erwin Daniel Bueno Troya expuso y realizó una práctica.
+
+\begin{tabularx}{\linewidth}{|C{0.65cm}|L{3.5cm}|C{1.1cm}|Y|}
+\hline
+\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta} \\
+\hline
+D1 & Cumplimiento de la guía (10) & 2 & Tema: TCP, UDP y WebSockets. Tres paneles. \\
+\hline
+D2 & Fundamentación conceptual (20) & 3 & Tabla: avisos por evento y actualizaciones periódicas. \\
+\hline
+D3 & Desarrollo técnico y demostración (15) & 2 & Bueno hizo práctica. Castro y Macías expusieron sin práctica. \\
+\hline
+D4 & Análisis crítico y recomendación (20) & 0 & Tabla: los tres paneles contemplan la reconexión. \\
+\hline
+D5 & Comunicación oral y visual (25) & 1 & Expusieron los tres. Tabla comparativa de paneles. \\
+\hline
+D6 & Fuentes y créditos (10) & 0 & Bibliografía del equipo en formato IEEE. \\
+\hline
+\end{tabularx}
+
+\textbf{Nota de ejemplo (niveles aleatorios).} \(\dfrac{10\cdot2+20\cdot3+15\cdot2+20\cdot0+25\cdot1+10\cdot0}{40} = 3{,}375\) sobre 10.
+
+\textbf{Fortaleza.} La tabla usa criterios comunes para recorrer los tres paneles y considerar qué pasa si se pierde la conexión.
+
+\textbf{Mejora sugerida.} Incluir una desconexión breve y mostrar cómo el panel de la práctica recupera o recarga su estado.
+
+\clearpage
+
+\section{Equipo LSZ --- Computación paralela y análisis de RabbitMQ}
+\textbf{Orden de exposición:} 5.º \par
+\textbf{Fecha:} 03/12/2026 \quad \textbf{Inicio:} 13:35 \quad \textbf{Fin:} 14:30\par \textbf{Duración:} 55 min \quad \textbf{Tiempo asignado:} ninguno.
+
+\textbf{Participación registrada.} Darwin Sánchez expuso, mostró un video y realizó una práctica. Ángel Zambrano expuso y mostró un video. Rocío Loor expuso y realizó una práctica.
+
+\begin{tabularx}{\linewidth}{|C{0.65cm}|L{3.5cm}|C{1.1cm}|Y|}
+\hline
+\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta} \\
+\hline
+D1 & Cumplimiento de la guía (10) & 0 & Tema: computación paralela y RabbitMQ. \\
+\hline
+D2 & Fundamentación conceptual (20) & 2 & Láms. 2–5: paralelismo, concurrencia y reparto de pedidos. \\
+\hline
+D3 & Desarrollo técnico y demostración (15) & 4 & Prácticas de Sánchez y Loor. \\
+\hline
+D4 & Análisis crítico y recomendación (20) & 2 & Láms. 30–35: RabbitMQ y Kafka según el caso de uso. \\
+\hline
+D5 & Comunicación oral y visual (25) & 2 & Expusieron los tres. Sánchez y Zambrano mostraron videos. \\
+\hline
+D6 & Fuentes y créditos (10) & 0 & Láms. 36–41: documentación de RabbitMQ y estudios comparativos. \\
+\hline
+\end{tabularx}
+
+\textbf{Nota de ejemplo (niveles aleatorios).} \(\dfrac{10\cdot0+20\cdot2+15\cdot4+20\cdot2+25\cdot2+10\cdot0}{40} = 4{,}75\) sobre 10.
+
+\textbf{Fortaleza.} El ejemplo de pedidos de distinta duración muestra por qué el reparto del trabajo afecta el resultado.
+
+\textbf{Mejora sugerida.} Mostrar una comparación con la misma carga y señalar qué cambia al variar los consumidores o el reparto de mensajes.
+
+
+
+\section*{Declaración de uso de inteligencia artificial}
+Se usó Codex de OpenAI (modelo GPT-6) como apoyo para abreviar los apuntes, contrastar nombres y temas con los documentos y calcular las notas de ejemplo. Los niveles definitivos se deben basar en la observación de clase.
+\end{document}
+
+
+
